@@ -32,7 +32,7 @@
    "ssq",
    "qlc"
   ],
-  "picks_refreshed_at": "2026-12-01 04:56",
+  "picks_refreshed_at": "2026-12-02 12:38",
   "stats_ran_at": "2026-08-30 19:17"
  },
  "games": {
@@ -40,11 +40,11 @@
    "id": "fc3d",
    "name": "福彩3D",
    "kind": "digit",
-   "n": 7827,
+   "n": 7828,
    "first": "2004001",
-   "last": "2026320",
+   "last": "2026321",
    "first_date": "2004-10-18",
-   "last_date": "2026-11-30",
+   "last_date": "2026-12-01",
    "digits": 3,
    "p": {
     "uniformity": 0.2313,
@@ -181,7 +181,7 @@
      {
       "pos": 1,
       "never_picked": [
-       4
+       2
       ],
       "methods": [
        {
@@ -220,7 +220,7 @@
         "next_pick": [
          9,
          6,
-         0
+         8
         ]
        },
        {
@@ -231,9 +231,9 @@
         "p_rows": 0.3573,
         "significant": false,
         "next_pick": [
+         0,
          3,
-         5,
-         2
+         5
         ]
        },
        {
@@ -272,7 +272,7 @@
         "next_pick": [
          3,
          1,
-         8
+         0
         ]
        },
        {
@@ -296,9 +296,9 @@
         "p_rows": 0.1277,
         "significant": false,
         "next_pick": [
-         6,
-         7,
-         1
+         4,
+         0,
+         9
         ]
        },
        {
@@ -311,7 +311,7 @@
         "next_pick": [
          9,
          6,
-         0
+         8
         ]
        },
        {
@@ -335,9 +335,9 @@
         "p_rows": 0.3393,
         "significant": false,
         "next_pick": [
+         8,
          3,
-         1,
-         9
+         7
         ]
        },
        {
@@ -349,8 +349,8 @@
         "significant": false,
         "next_pick": [
          8,
-         6,
-         3
+         3,
+         1
         ]
        }
       ]
@@ -406,9 +406,9 @@
         "p_rows": 0.4571,
         "significant": false,
         "next_pick": [
+         8,
          7,
-         6,
-         2
+         6
         ]
        },
        {
@@ -445,9 +445,9 @@
         "p_rows": 0.2874,
         "significant": false,
         "next_pick": [
+         8,
          0,
-         4,
-         6
+         4
         ]
        },
        {
@@ -471,9 +471,9 @@
         "p_rows": 0.8862,
         "significant": false,
         "next_pick": [
-         5,
-         8,
-         6
+         7,
+         0,
+         9
         ]
        },
        {
@@ -510,9 +510,9 @@
         "p_rows": 0.7964,
         "significant": false,
         "next_pick": [
+         8,
          3,
-         1,
-         9
+         7
         ]
        },
        {
@@ -524,7 +524,7 @@
         "significant": false,
         "next_pick": [
          4,
-         8,
+         0,
          6
         ]
        }
@@ -568,9 +568,9 @@
         "p_rows": 0.1737,
         "significant": false,
         "next_pick": [
-         9,
          3,
-         2
+         2,
+         1
         ]
        },
        {
@@ -581,9 +581,9 @@
         "p_rows": 0.1816,
         "significant": false,
         "next_pick": [
+         9,
          0,
-         7,
-         6
+         7
         ]
        },
        {
@@ -594,9 +594,9 @@
         "p_rows": 0.3413,
         "significant": false,
         "next_pick": [
-         6,
          0,
-         5
+         1,
+         6
         ]
        },
        {
@@ -609,7 +609,7 @@
         "next_pick": [
          1,
          2,
-         6
+         9
         ]
        },
        {
@@ -646,9 +646,9 @@
         "p_rows": 0.4152,
         "significant": false,
         "next_pick": [
-         7,
          0,
-         9
+         9,
+         7
         ]
        },
        {
@@ -659,9 +659,9 @@
         "p_rows": 0.1457,
         "significant": false,
         "next_pick": [
-         9,
          3,
-         2
+         2,
+         1
         ]
        },
        {
@@ -685,9 +685,9 @@
         "p_rows": 0.2236,
         "significant": false,
         "next_pick": [
+         8,
          3,
-         1,
-         9
+         7
         ]
        },
        {
@@ -699,7 +699,7 @@
         "significant": false,
         "next_pick": [
          0,
-         1,
+         8,
          9
         ]
        }
@@ -708,6 +708,15 @@
     ]
    },
    "recent": [
+    {
+     "期号": "2026321",
+     "日期": "2026-12-01",
+     "nums": [
+      0,
+      8,
+      9
+     ]
+    },
     {
      "期号": "2026320",
      "日期": "2026-11-30",
@@ -968,15 +977,6 @@
       9,
       3
      ]
-    },
-    {
-     "期号": "2026291",
-     "日期": "2026-11-01",
-     "nums": [
-      0,
-      8,
-      6
-     ]
     }
    ]
   },
@@ -984,11 +984,11 @@
    "id": "pl3",
    "name": "排列3",
    "kind": "digit",
-   "n": 7795,
+   "n": 7796,
    "first": "04001",
-   "last": "26320",
+   "last": "26321",
    "first_date": "2004-11-14",
-   "last_date": "2026-11-30",
+   "last_date": "2026-12-01",
    "digits": 3,
    "p": {
     "uniformity": 0.5314,
@@ -1173,9 +1173,9 @@
         "p_rows": 0.7246,
         "significant": false,
         "next_pick": [
+         4,
          9,
-         5,
-         1
+         5
         ]
        },
        {
@@ -1186,8 +1186,8 @@
         "p_rows": 0.0619,
         "significant": false,
         "next_pick": [
-         2,
          0,
+         2,
          3
         ]
        },
@@ -1238,9 +1238,9 @@
         "p_rows": 0.4092,
         "significant": false,
         "next_pick": [
+         2,
          5,
-         6,
-         0
+         4
         ]
        },
        {
@@ -1277,9 +1277,9 @@
         "p_rows": 0.8762,
         "significant": false,
         "next_pick": [
-         4,
          9,
-         8
+         5,
+         1
         ]
        },
        {
@@ -1348,9 +1348,9 @@
         "p_rows": 0.5709,
         "significant": false,
         "next_pick": [
+         9,
          5,
-         7,
-         0
+         7
         ]
        },
        {
@@ -1361,9 +1361,9 @@
         "p_rows": 0.5848,
         "significant": false,
         "next_pick": [
-         7,
          4,
-         6
+         9,
+         7
         ]
        },
        {
@@ -1389,7 +1389,7 @@
         "next_pick": [
          7,
          4,
-         6
+         9
         ]
        },
        {
@@ -1413,9 +1413,9 @@
         "p_rows": 0.8822,
         "significant": false,
         "next_pick": [
-         9,
-         2,
-         8
+         5,
+         6,
+         4
         ]
        },
        {
@@ -1452,9 +1452,9 @@
         "p_rows": 0.3992,
         "significant": false,
         "next_pick": [
-         4,
          9,
-         8
+         5,
+         1
         ]
        },
        {
@@ -1465,8 +1465,8 @@
         "p_rows": 0.984,
         "significant": false,
         "next_pick": [
-         9,
          4,
+         9,
          7
         ]
        }
@@ -1523,9 +1523,9 @@
         "p_rows": 0.7764,
         "significant": false,
         "next_pick": [
+         3,
          7,
-         2,
-         4
+         2
         ]
        },
        {
@@ -1538,7 +1538,7 @@
         "next_pick": [
          0,
          2,
-         6
+         3
         ]
        },
        {
@@ -1550,8 +1550,8 @@
         "significant": false,
         "next_pick": [
          0,
-         1,
-         3
+         3,
+         1
         ]
        },
        {
@@ -1563,8 +1563,8 @@
         "significant": false,
         "next_pick": [
          2,
-         0,
-         3
+         3,
+         0
         ]
        },
        {
@@ -1588,9 +1588,9 @@
         "p_rows": 0.1577,
         "significant": false,
         "next_pick": [
-         9,
-         6,
-         4
+         4,
+         1,
+         6
         ]
        },
        {
@@ -1627,9 +1627,9 @@
         "p_rows": 0.1876,
         "significant": false,
         "next_pick": [
-         4,
          9,
-         8
+         5,
+         1
         ]
        },
        {
@@ -1640,9 +1640,9 @@
         "p_rows": 0.2255,
         "significant": false,
         "next_pick": [
-         3,
-         9,
-         6
+         4,
+         1,
+         2
         ]
        }
       ]
@@ -1650,6 +1650,15 @@
     ]
    },
    "recent": [
+    {
+     "期号": "26321",
+     "日期": "2026-12-01",
+     "nums": [
+      4,
+      9,
+      3
+     ]
+    },
     {
      "期号": "26320",
      "日期": "2026-11-30",
@@ -1910,15 +1919,6 @@
       4,
       6
      ]
-    },
-    {
-     "期号": "26291",
-     "日期": "2026-11-01",
-     "nums": [
-      2,
-      7,
-      6
-     ]
     }
    ]
   },
@@ -1926,11 +1926,11 @@
    "id": "pl5",
    "name": "排列5",
    "kind": "digit",
-   "n": 7793,
+   "n": 7794,
    "first": "04001",
-   "last": "26320",
+   "last": "26321",
    "first_date": "2004-11-14",
-   "last_date": "2026-11-30",
+   "last_date": "2026-12-01",
    "digits": 5,
    "p": {
     "uniformity": 0.6358,
@@ -2167,9 +2167,9 @@
         "p_rows": 0.7246,
         "significant": false,
         "next_pick": [
+         4,
          9,
-         5,
-         1
+         5
         ]
        },
        {
@@ -2180,8 +2180,8 @@
         "p_rows": 0.0858,
         "significant": false,
         "next_pick": [
-         2,
          0,
+         2,
          3
         ]
        },
@@ -2232,9 +2232,9 @@
         "p_rows": 0.3992,
         "significant": false,
         "next_pick": [
+         2,
          5,
-         6,
-         0
+         4
         ]
        },
        {
@@ -2271,9 +2271,9 @@
         "p_rows": 0.3293,
         "significant": false,
         "next_pick": [
-         3,
-         2,
-         5
+         0,
+         8,
+         7
         ]
        },
        {
@@ -2293,7 +2293,9 @@
      },
      {
       "pos": 2,
-      "never_picked": [],
+      "never_picked": [
+       3
+      ],
       "methods": [
        {
         "name": "freq_hot",
@@ -2342,9 +2344,9 @@
         "p_rows": 0.5389,
         "significant": false,
         "next_pick": [
+         9,
          5,
-         7,
-         0
+         7
         ]
        },
        {
@@ -2355,9 +2357,9 @@
         "p_rows": 0.5429,
         "significant": false,
         "next_pick": [
-         7,
          4,
-         6
+         9,
+         7
         ]
        },
        {
@@ -2383,7 +2385,7 @@
         "next_pick": [
          7,
          4,
-         6
+         9
         ]
        },
        {
@@ -2407,9 +2409,9 @@
         "p_rows": 0.9002,
         "significant": false,
         "next_pick": [
-         9,
-         2,
-         8
+         5,
+         4,
+         6
         ]
        },
        {
@@ -2446,9 +2448,9 @@
         "p_rows": 0.6727,
         "significant": false,
         "next_pick": [
-         3,
-         2,
-         5
+         0,
+         8,
+         7
         ]
        },
        {
@@ -2459,8 +2461,8 @@
         "p_rows": 0.998,
         "significant": false,
         "next_pick": [
-         9,
          4,
+         9,
          7
         ]
        }
@@ -2517,9 +2519,9 @@
         "p_rows": 0.8004,
         "significant": false,
         "next_pick": [
+         3,
          7,
-         2,
-         4
+         2
         ]
        },
        {
@@ -2532,7 +2534,7 @@
         "next_pick": [
          0,
          2,
-         6
+         3
         ]
        },
        {
@@ -2544,8 +2546,8 @@
         "significant": false,
         "next_pick": [
          0,
-         1,
-         3
+         3,
+         1
         ]
        },
        {
@@ -2557,8 +2559,8 @@
         "significant": false,
         "next_pick": [
          2,
-         0,
-         3
+         3,
+         0
         ]
        },
        {
@@ -2582,9 +2584,9 @@
         "p_rows": 0.2016,
         "significant": false,
         "next_pick": [
-         9,
-         6,
-         4
+         4,
+         1,
+         6
         ]
        },
        {
@@ -2621,9 +2623,9 @@
         "p_rows": 0.0319,
         "significant": false,
         "next_pick": [
-         3,
-         2,
-         5
+         0,
+         8,
+         7
         ]
        },
        {
@@ -2634,9 +2636,9 @@
         "p_rows": 0.3613,
         "significant": false,
         "next_pick": [
-         3,
-         9,
-         6
+         4,
+         1,
+         2
         ]
        }
       ]
@@ -2692,9 +2694,9 @@
         "p_rows": 0.7186,
         "significant": false,
         "next_pick": [
+         6,
          0,
-         7,
-         4
+         7
         ]
        },
        {
@@ -2707,7 +2709,7 @@
         "next_pick": [
          4,
          0,
-         2
+         6
         ]
        },
        {
@@ -2720,7 +2722,7 @@
         "next_pick": [
          4,
          2,
-         7
+         6
         ]
        },
        {
@@ -2733,7 +2735,7 @@
         "next_pick": [
          4,
          0,
-         7
+         6
         ]
        },
        {
@@ -2757,9 +2759,9 @@
         "p_rows": 0.7705,
         "significant": false,
         "next_pick": [
-         8,
+         5,
          4,
-         2
+         0
         ]
        },
        {
@@ -2796,9 +2798,9 @@
         "p_rows": 0.493,
         "significant": false,
         "next_pick": [
-         3,
-         2,
-         5
+         0,
+         8,
+         7
         ]
        },
        {
@@ -2811,7 +2813,7 @@
         "next_pick": [
          4,
          2,
-         8
+         0
         ]
        }
       ]
@@ -2870,8 +2872,8 @@
         "p_rows": 0.9022,
         "significant": false,
         "next_pick": [
-         2,
          7,
+         2,
          8
         ]
        },
@@ -2936,8 +2938,8 @@
         "significant": false,
         "next_pick": [
          7,
-         5,
-         9
+         8,
+         2
         ]
        },
        {
@@ -2974,9 +2976,9 @@
         "p_rows": 0.8862,
         "significant": false,
         "next_pick": [
-         3,
-         2,
-         5
+         0,
+         8,
+         7
         ]
        },
        {
@@ -2987,7 +2989,7 @@
         "p_rows": 0.5888,
         "significant": false,
         "next_pick": [
-         9,
+         2,
          3,
          7
         ]
@@ -2997,6 +2999,17 @@
     ]
    },
    "recent": [
+    {
+     "期号": "26321",
+     "日期": "2026-12-01",
+     "nums": [
+      4,
+      9,
+      3,
+      6,
+      7
+     ]
+    },
     {
      "期号": "26320",
      "日期": "2026-11-30",
@@ -3315,17 +3328,6 @@
       1,
       0
      ]
-    },
-    {
-     "期号": "26291",
-     "日期": "2026-11-01",
-     "nums": [
-      2,
-      7,
-      6,
-      2,
-      4
-     ]
     }
    ]
   },
@@ -3333,11 +3335,11 @@
    "id": "qxc",
    "name": "七星彩",
    "kind": "digit",
-   "n": 3101,
+   "n": 3102,
    "first": "04101",
-   "last": "26136",
+   "last": "26138",
    "first_date": "2004-05-21",
-   "last_date": "2026-11-27",
+   "last_date": "2026-12-01",
    "digits": 7,
    "p": {
     "uniformity": 0.1617,
@@ -3585,7 +3587,9 @@
     "positions": [
      {
       "pos": 1,
-      "never_picked": [],
+      "never_picked": [
+       5
+      ],
       "methods": [
        {
         "name": "freq_hot",
@@ -3634,9 +3638,9 @@
         "p_rows": 0.4611,
         "significant": false,
         "next_pick": [
+         4,
          6,
-         0,
-         4
+         0
         ]
        },
        {
@@ -3648,8 +3652,8 @@
         "significant": false,
         "next_pick": [
          6,
-         9,
-         2
+         2,
+         9
         ]
        },
        {
@@ -3675,7 +3679,7 @@
         "next_pick": [
          6,
          9,
-         5
+         4
         ]
        },
        {
@@ -3700,7 +3704,7 @@
         "significant": false,
         "next_pick": [
          9,
-         4,
+         0,
          6
         ]
        },
@@ -3738,9 +3742,9 @@
         "p_rows": 0.0519,
         "significant": false,
         "next_pick": [
+         0,
          6,
-         4,
-         5
+         7
         ]
        },
        {
@@ -3753,7 +3757,7 @@
         "next_pick": [
          9,
          6,
-         2
+         8
         ]
        }
       ]
@@ -3798,7 +3802,7 @@
         "next_pick": [
          6,
          9,
-         1
+         3
         ]
        },
        {
@@ -3809,9 +3813,9 @@
         "p_rows": 0.3653,
         "significant": false,
         "next_pick": [
+         1,
          4,
-         8,
-         2
+         8
         ]
        },
        {
@@ -3848,9 +3852,9 @@
         "p_rows": 0.8204,
         "significant": false,
         "next_pick": [
+         1,
          3,
-         9,
-         1
+         9
         ]
        },
        {
@@ -3875,8 +3879,8 @@
         "significant": false,
         "next_pick": [
          1,
-         3,
-         4
+         5,
+         2
         ]
        },
        {
@@ -3889,7 +3893,7 @@
         "next_pick": [
          6,
          9,
-         1
+         3
         ]
        },
        {
@@ -3913,9 +3917,9 @@
         "p_rows": 0.515,
         "significant": false,
         "next_pick": [
+         0,
          6,
-         4,
-         5
+         7
         ]
        },
        {
@@ -3928,14 +3932,16 @@
         "next_pick": [
          3,
          1,
-         9
+         5
         ]
        }
       ]
      },
      {
       "pos": 3,
-      "never_picked": [],
+      "never_picked": [
+       4
+      ],
       "methods": [
        {
         "name": "freq_hot",
@@ -3984,8 +3990,8 @@
         "p_rows": 0.505,
         "significant": false,
         "next_pick": [
-         8,
          2,
+         8,
          1
         ]
        },
@@ -3999,7 +4005,7 @@
         "next_pick": [
          8,
          1,
-         6
+         2
         ]
        },
        {
@@ -4012,7 +4018,7 @@
         "next_pick": [
          8,
          1,
-         5
+         3
         ]
        },
        {
@@ -4024,8 +4030,8 @@
         "significant": false,
         "next_pick": [
          8,
-         1,
-         2
+         2,
+         1
         ]
        },
        {
@@ -4049,9 +4055,9 @@
         "p_rows": 0.0778,
         "significant": false,
         "next_pick": [
-         6,
-         4,
-         1
+         8,
+         3,
+         6
         ]
        },
        {
@@ -4088,9 +4094,9 @@
         "p_rows": 0.5808,
         "significant": false,
         "next_pick": [
+         0,
          6,
-         4,
-         5
+         7
         ]
        },
        {
@@ -4101,16 +4107,18 @@
         "p_rows": 0.0259,
         "significant": false,
         "next_pick": [
-         6,
+         8,
          1,
-         8
+         6
         ]
        }
       ]
      },
      {
       "pos": 4,
-      "never_picked": [],
+      "never_picked": [
+       8
+      ],
       "methods": [
        {
         "name": "freq_hot",
@@ -4159,9 +4167,9 @@
         "p_rows": 0.8643,
         "significant": false,
         "next_pick": [
+         4,
          1,
-         0,
-         8
+         0
         ]
        },
        {
@@ -4173,8 +4181,8 @@
         "significant": false,
         "next_pick": [
          1,
-         5,
-         4
+         4,
+         5
         ]
        },
        {
@@ -4199,8 +4207,8 @@
         "significant": false,
         "next_pick": [
          1,
-         0,
-         5
+         4,
+         0
         ]
        },
        {
@@ -4224,9 +4232,9 @@
         "p_rows": 0.8483,
         "significant": false,
         "next_pick": [
-         1,
-         2,
-         0
+         7,
+         6,
+         2
         ]
        },
        {
@@ -4263,9 +4271,9 @@
         "p_rows": 0.9341,
         "significant": false,
         "next_pick": [
+         0,
          6,
-         4,
-         5
+         7
         ]
        },
        {
@@ -4375,9 +4383,9 @@
         "p_rows": 0.4651,
         "significant": false,
         "next_pick": [
+         6,
          0,
-         9,
-         7
+         9
         ]
        },
        {
@@ -4401,9 +4409,9 @@
         "p_rows": 0.6427,
         "significant": false,
         "next_pick": [
+         6,
          0,
-         2,
-         6
+         2
         ]
        },
        {
@@ -4440,9 +4448,9 @@
         "p_rows": 0.6008,
         "significant": false,
         "next_pick": [
+         0,
          6,
-         4,
-         5
+         7
         ]
        },
        {
@@ -4453,8 +4461,8 @@
         "p_rows": 0.7685,
         "significant": false,
         "next_pick": [
-         0,
          8,
+         0,
          5
         ]
        }
@@ -4511,9 +4519,9 @@
         "p_rows": 0.2455,
         "significant": false,
         "next_pick": [
+         2,
          6,
-         1,
-         2
+         1
         ]
        },
        {
@@ -4525,8 +4533,8 @@
         "significant": false,
         "next_pick": [
          3,
-         4,
-         2
+         2,
+         4
         ]
        },
        {
@@ -4537,8 +4545,8 @@
         "p_rows": 0.5729,
         "significant": false,
         "next_pick": [
-         3,
          2,
+         3,
          1
         ]
        },
@@ -4576,8 +4584,8 @@
         "p_rows": 0.7066,
         "significant": false,
         "next_pick": [
-         6,
-         2,
+         7,
+         1,
          5
         ]
        },
@@ -4615,9 +4623,9 @@
         "p_rows": 0.4611,
         "significant": false,
         "next_pick": [
+         0,
          6,
-         4,
-         5
+         7
         ]
        },
        {
@@ -4628,18 +4636,16 @@
         "p_rows": 0.9441,
         "significant": false,
         "next_pick": [
-         4,
-         2,
-         3
+         1,
+         3,
+         4
         ]
        }
       ]
      },
      {
       "pos": 7,
-      "never_picked": [
-       3
-      ],
+      "never_picked": [],
       "methods": [
        {
         "name": "freq_hot",
@@ -4688,8 +4694,8 @@
         "p_rows": 0.4092,
         "significant": false,
         "next_pick": [
-         9,
          6,
+         9,
          5
         ]
        },
@@ -4701,9 +4707,9 @@
         "p_rows": 0.3733,
         "significant": false,
         "next_pick": [
-         9,
+         6,
          8,
-         6
+         9
         ]
        },
        {
@@ -4716,7 +4722,7 @@
         "next_pick": [
          6,
          0,
-         5
+         1
         ]
        },
        {
@@ -4753,9 +4759,9 @@
         "p_rows": 0.9541,
         "significant": false,
         "next_pick": [
-         7,
-         0,
-         6
+         3,
+         9,
+         8
         ]
        },
        {
@@ -4792,9 +4798,9 @@
         "p_rows": 0.3992,
         "significant": false,
         "next_pick": [
+         0,
          6,
-         4,
-         5
+         7
         ]
        },
        {
@@ -4807,7 +4813,7 @@
         "next_pick": [
          6,
          0,
-         7
+         9
         ]
        }
       ]
@@ -4815,6 +4821,19 @@
     ]
    },
    "recent": [
+    {
+     "期号": "26138",
+     "日期": "2026-12-01",
+     "nums": [
+      4,
+      1,
+      2,
+      4,
+      6,
+      2,
+      6
+     ]
+    },
     {
      "期号": "26136",
      "日期": "2026-11-27",
@@ -5190,19 +5209,6 @@
       7,
       3,
       0
-     ]
-    },
-    {
-     "期号": "26099",
-     "日期": "2026-08-28",
-     "nums": [
-      9,
-      4,
-      6,
-      3,
-      3,
-      4,
-      5
      ]
     }
    ]
@@ -6603,11 +6609,11 @@
    "id": "ssq",
    "name": "双色球",
    "kind": "set",
-   "n": 3534,
+   "n": 3535,
    "first": "03001",
-   "last": "26137",
+   "last": "26138",
    "first_date": "2003-02-23",
-   "last_date": "2026-11-29",
+   "last_date": "2026-12-01",
    "train": 874,
    "oos": 2622,
    "zones": {
@@ -6616,7 +6622,7 @@
      "drawn": 6,
      "pick": 10,
      "never_picked": [
-      19
+      5
      ],
      "consensus": [
       {
@@ -6854,9 +6860,9 @@
         15,
         20,
         23,
-        24,
         25,
-        28
+        28,
+        31
        ]
       },
       {
@@ -6877,13 +6883,13 @@
         2,
         7,
         9,
-        11,
         12,
-        18,
-        22,
+        14,
+        19,
+        21,
+        24,
         27,
-        29,
-        30
+        29
        ]
       },
       {
@@ -6901,14 +6907,14 @@
        ],
        "significant": false,
        "next_pick": [
+        2,
         4,
-        9,
         10,
-        11,
         14,
-        20,
+        19,
         22,
         26,
+        27,
         29,
         30
        ]
@@ -6957,13 +6963,13 @@
        "next_pick": [
         2,
         4,
-        5,
         9,
         10,
-        13,
         14,
+        21,
         22,
         26,
+        27,
         30
        ]
       },
@@ -7009,16 +7015,16 @@
        ],
        "significant": false,
        "next_pick": [
-        1,
         2,
-        3,
         6,
+        7,
+        9,
         14,
         17,
         18,
         22,
         26,
-        32
+        30
        ]
       },
       {
@@ -7043,9 +7049,9 @@
         15,
         20,
         23,
-        24,
         25,
-        28
+        28,
+        31
        ]
       },
       {
@@ -7090,16 +7096,16 @@
        ],
        "significant": false,
        "next_pick": [
-        2,
-        7,
-        9,
-        21,
-        22,
+        6,
+        8,
+        11,
+        13,
+        17,
+        20,
         23,
         25,
-        27,
-        28,
-        31
+        26,
+        32
        ]
       },
       {
@@ -7117,13 +7123,13 @@
        ],
        "significant": false,
        "next_pick": [
-        1,
         2,
+        4,
         6,
         10,
-        13,
         14,
         17,
+        18,
         22,
         26,
         30
@@ -7147,13 +7153,13 @@
         1,
         2,
         6,
+        7,
+        9,
         14,
-        17,
         18,
         20,
         22,
-        26,
-        30
+        26
        ]
       },
       {
@@ -7171,7 +7177,7 @@
        ],
        "significant": false,
        "next_pick": [
-        1,
+        2,
         4,
         6,
         10,
@@ -7198,13 +7204,13 @@
        ],
        "significant": false,
        "next_pick": [
-        1,
         2,
-        6,
+        4,
+        9,
         10,
-        13,
         14,
         17,
+        18,
         22,
         26,
         30
@@ -7217,7 +7223,6 @@
      "drawn": 1,
      "pick": 4,
      "never_picked": [
-      3,
       9
      ],
      "consensus": [
@@ -7388,8 +7393,8 @@
        "next_pick": [
         5,
         8,
-        12,
-        13
+        10,
+        12
        ]
       },
       {
@@ -7491,10 +7496,10 @@
        ],
        "significant": false,
        "next_pick": [
-        6,
-        10,
-        13,
-        16
+        2,
+        12,
+        14,
+        15
        ]
       },
       {
@@ -7555,9 +7560,9 @@
        "significant": false,
        "next_pick": [
         1,
-        4,
-        13,
-        14
+        11,
+        12,
+        13
        ]
       },
       {
@@ -7575,10 +7580,10 @@
        ],
        "significant": false,
        "next_pick": [
-        4,
+        3,
+        5,
         11,
-        12,
-        16
+        12
        ]
       },
       {
@@ -7597,7 +7602,7 @@
        "significant": false,
        "next_pick": [
         1,
-        5,
+        2,
         12,
         16
        ]
@@ -7617,7 +7622,7 @@
        ],
        "significant": false,
        "next_pick": [
-        4,
+        5,
         11,
         12,
         16
@@ -7638,10 +7643,10 @@
        ],
        "significant": false,
        "next_pick": [
-        4,
+        3,
+        5,
         11,
-        12,
-        16
+        12
        ]
       }
      ]
@@ -7649,6 +7654,19 @@
    },
    "n_methods": 16,
    "recent": [
+    {
+     "期号": "26138",
+     "日期": "2026-12-01",
+     "nums": [
+      2,
+      14,
+      19,
+      21,
+      24,
+      27,
+      10
+     ]
+    },
     {
      "期号": "26137",
      "日期": "2026-11-29",
@@ -8024,19 +8042,6 @@
       30,
       33,
       6
-     ]
-    },
-    {
-     "期号": "26108",
-     "日期": "2026-09-17",
-     "nums": [
-      6,
-      11,
-      13,
-      14,
-      20,
-      28,
-      16
      ]
     }
    ]
