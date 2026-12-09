@@ -24,7 +24,7 @@ export function FontSizeControl() {
       <button
         onClick={() => change(-1)}
         disabled={size === STEPS[0]}
-        className="w-7 h-7 flex items-center justify-center text-[11px] font-bold text-gray-400 dark:text-zinc-500 hover:text-gray-700 dark:hover:text-zinc-200 hover:bg-gray-100 dark:hover:bg-white/5 disabled:opacity-30 disabled:cursor-not-allowed transition-all"
+        className="w-6 sm:w-7 h-7 flex items-center justify-center text-[11px] font-bold text-gray-400 dark:text-zinc-500 hover:text-gray-700 dark:hover:text-zinc-200 hover:bg-gray-100 dark:hover:bg-white/5 disabled:opacity-30 disabled:cursor-not-allowed transition-all"
         title="Smaller text"
       >
         A
@@ -33,7 +33,7 @@ export function FontSizeControl() {
       <button
         onClick={() => change(1)}
         disabled={size === STEPS[STEPS.length - 1]}
-        className="w-7 h-7 flex items-center justify-center text-[14px] font-bold text-gray-400 dark:text-zinc-500 hover:text-gray-700 dark:hover:text-zinc-200 hover:bg-gray-100 dark:hover:bg-white/5 disabled:opacity-30 disabled:cursor-not-allowed transition-all"
+        className="w-6 sm:w-7 h-7 flex items-center justify-center text-[14px] font-bold text-gray-400 dark:text-zinc-500 hover:text-gray-700 dark:hover:text-zinc-200 hover:bg-gray-100 dark:hover:bg-white/5 disabled:opacity-30 disabled:cursor-not-allowed transition-all"
         title="Larger text"
       >
         A

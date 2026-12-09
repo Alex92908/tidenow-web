@@ -32,7 +32,10 @@ export function AISettingsButton({ locale }: { locale: string }) {
         ].join(" ")}
       >
         <span className="text-sm leading-none">⚙️</span>
-        <span>{locale === "zh" ? "AI 设置" : "AI Settings"}</span>
+        {/* Label collapses to gear-only on very narrow screens (<=380px):
+            the labeled pill is ~87px and row 1 would otherwise push the
+            locale switch off-screen on 360–375px phones. Labeled at 381px+. */}
+        <span className="max-[380px]:hidden">{locale === "zh" ? "AI 设置" : "AI Settings"}</span>
         {!hasKey && (
           <span className="absolute -top-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-amber-400 ring-2 ring-white dark:ring-[#0a0a0f]" />
         )}
